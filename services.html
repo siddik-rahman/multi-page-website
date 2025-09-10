@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200 font-sans">
+     <!-- Navbar -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">MyBusiness</h1>
+      <nav class="hidden md:flex gap-6">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="about.html" class="hover:text-blue-600">About</a>
+        <a href="services.html" class="text-blue-600 font-semibold">Services</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <nav id="mobile-menu" class="hidden flex flex-col bg-gray-100 p-4 md:hidden">
+      <a href="index.html" class="py-2">Home</a>
+      <a href="about.html" class="py-2">About</a>
+      <a href="services.html" class="py-2">Services</a>
+      <a href="contact.html" class="py-2">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section class="max-w-6xl mx-auto py-20 px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow-md rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-2">Web Design</h3>
+        <p class="text-gray-600">Modern and user-friendly web design tailored to your business needs.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-2">Frontend Development</h3>
+        <p class="text-gray-600">Responsive, fast, and SEO-friendly websites using HTML, CSS, JS & Tailwind.</p>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-2">Landing Pages</h3>
+        <p class="text-gray-600">High-converting landing pages that bring more customers to your business.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>© 2025 MyBusiness. All rights reserved.</p>
+  </footer>
+  <script >
+     const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+  </script>
+</body>
+</html>
